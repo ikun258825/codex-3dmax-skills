@@ -1,0 +1,19 @@
+# Keep client assets, working files and local diagnostics out of the repo.
+*.max
+*.max.bak
+*.sv$
+*.fbx
+*.glb
+*.spp
+*.bin
+*.zip
+*.native-backup
+*.repacking
+*.log
+*.py[cod]
+__pycache__/
+.env
+.env.*
+.venv/
+Thumbs.db
+.DS_Store
